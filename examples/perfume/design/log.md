@@ -43,3 +43,19 @@ Newest at the bottom.
 - 2026-12-30: Built the home page. Checked at 360, 768, 1280 and 1920px and with reduced motion. Next: Replace the sample products and add a real checkout
 
 - 2026-12-30: Finished the build phase
+
+- 2026-12-30: Changed assets from "No photos, no logo" to "Real free photos from Unsplash, no logo" because asked for real images, GSAP and a proper premium look after seeing the first version
+
+- 2026-12-30: Changed direction from "B, Eight hours" to "Through the glass: a scroll film that goes inside the bottle" because asked for real images, GSAP and a proper premium look after seeing the first version
+
+- 2026-12-30: Changed layout from "Big sentence, full-width hour chart, then rows" to "Full-screen photo scenes, then a row of three bottles" because asked for real images, GSAP and a proper premium look after seeing the first version
+
+- 2026-12-30: Changed colour from "Bergamot, pink pepper and vetiver on cool pale green" to "Taken from the bottle photo: liquid yellow, black cap, white" because asked for real images, GSAP and a proper premium look after seeing the first version
+
+- 2026-12-30: Changed type from "Familjen Grotesk only" to "Tenor Sans with Figtree" because asked for real images, GSAP and a proper premium look after seeing the first version
+
+- 2026-12-30: Changed motion from "Scroll story: the day moves sideways once" to "Product film (GSAP)" because asked for real images, GSAP and a proper premium look after seeing the first version
+
+- 2026-12-30: Changed taste from "Colour from ingredients; no dark bottle photo" to "Real photography and a premium feel; the drawn chart was not enough" because asked for real images, GSAP and a proper premium look after seeing the first version
+
+- 2026-12-30: Rebuilt the page as a scroll film with real photos. Checked at 390 and 1280px and with reduced motion. Next: Replace the sample products and photos, and add a real checkout

@@ -60,9 +60,9 @@ A saved choice can't be replaced by accident: the script refuses until the AI pa
 
 ## Example
 
-[`examples/perfume`](examples/perfume) is a test run for a made-up brand, with its references, three directions, design notes and finished Next.js page.
+[`examples/perfume`](examples/perfume) is a test run for a made-up brand, with its references, three directions, design notes and finished Next.js page. The first version was flat colour and drawn shapes. Then we asked for real photos and a more premium feel, so the design changed and the log says why. Photos are from Unsplash, credited on the page.
 
-![Perfume page: "Smell it at nine. Smell it again at five." above a chart of three scent notes](docs/images/perfume-hero.png)
+![Perfume page: a square bottle of yellow perfume in front of the words Low Sun](docs/images/perfume-hero.png)
 
 ## Why it works this way
 

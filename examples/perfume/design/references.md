@@ -1,5 +1,7 @@
 # References
 
+The first round, before the change to real photos.
+
 Opened on 30 December 2026.
 
 | Site | How seen | Does well | Idea to borrow |
@@ -32,3 +34,15 @@ Nothing on these first screens says how a scent changes or how long it lasts, wh
 ## From another field
 
 Tide tables and streamgraphs: one picture that shows how much of something there is at each hour.
+
+## Second round: photos
+
+All from Unsplash, free licence, 30 December 2026. Bottles with a visible brand were left out.
+
+| File | Photographer | Page |
+| --- | --- | --- |
+| bottle (cut out, liquid recoloured for two scents) | Akhilesh Sharma | https://unsplash.com/photos/a-bottle-of-perfume-sitting-on-top-of-a-table-vf6DtLlwjTk |
+| bergamot | Andreas Conrad | https://unsplash.com/photos/green-lemon-on-leafy-orchard-branch-Nn48Sdb6Jso |
+| resin | Safwan Thottoli | https://unsplash.com/photos/a-close-up-of-some-very-pretty-yellow-rocks-u37SOLQkxfw |
+| smoke | Pascal Meier | https://unsplash.com/photos/white-smoke-1uVCTVSn-2o |
+| wood | Joshua Gresham | https://unsplash.com/photos/brown-wooden-door-with-silver-door-knob-GJxNMx-HviM |

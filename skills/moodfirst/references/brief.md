@@ -19,4 +19,9 @@ MF pick pages "Home, scents, one scent, about" --by person
 MF done brief
 ```
 
-Assets decide what is possible. With no photos, plan a design that is strong without them (type, colour, drawing, shape), and say that real photos are needed before launch. Never fill the gap with invented reviews, customer logos, awards or numbers.
+Assets decide what is possible. If they have no photos, ask which they want:
+
+- **Free stock photos** (recommend for shops, food, travel, beauty and anything sold on how it looks). Flat shapes rarely feel premium there. Use a source with a clear free licence, such as Unsplash, skip photos that show another company's brand, and save each photographer and page in `design/references.md`.
+- **No photos**: a design carried by type, colour and drawing. Good for tools, writing and services.
+
+Either way, say that their own photos should replace stand-ins before launch. Never fill the gap with invented reviews, customer logos, awards or numbers.

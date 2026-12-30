@@ -60,7 +60,7 @@ dt { font: 600 16px/1.5 ui-monospace, monospace; }
   & .proof p { margin-top: 20px; }
   & .proof > div:first-child { padding-right: var(--pad); }
   & .shots { display: flex; gap: 20px; overflow-x: auto; margin-top: 44px; padding: 0 var(--pad) 12px 0; }
-  & .shots img { flex: 0 0 min(78vw, 680px); border-radius: 0 0 14px 14px; }
+  & .shots img { flex: 0 0 min(78vw, 680px); border: 2px solid; border-radius: 0 0 14px 14px; }
   & .memory { background: var(--mint); margin-top: 120px; padding: 90px var(--pad); display: grid; grid-template-columns: 1fr 1fr; gap: 28px 6vw; }
   & .memory h2 { grid-row: span 2; }
   & dl div { padding: 14px 0; border-top: 2px solid; }
@@ -105,6 +105,7 @@ dt { font: 600 16px/1.5 ui-monospace, monospace; }
   & .steps li:nth-child(n + 4) { grid-column: span 3; }
   & .steps li::before { content: counter(s); display: block; font: 900 5.4rem/1 var(--head); color: var(--signal); margin-bottom: 14px; }
   & .proof p { margin-top: 14px; }
+  & .shots img:first-child { grid-column: 1 / -1; }
   & .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; background: var(--fg); border-top: 3px solid; }
   & dl { margin-top: 24px; }
   & .memory p { margin-top: 14px; }
@@ -146,9 +147,9 @@ dt { font: 600 16px/1.5 ui-monospace, monospace; }
   & .proof > div:first-child { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 6vw; }
   & .proof h2 { grid-column: 1 / -1; }
   & .links { align-self: end; }
-  & .shots { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin-top: 48px; }
+  & .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; }
   & .shots img { filter: grayscale(1); mix-blend-mode: screen; height: 100%; object-fit: cover; object-position: left; }
-  & .shots img:nth-child(2) { order: -1; grid-row: span 2; }
+  & .shots img:first-child { grid-column: 1 / -1; }
   & .memory p { margin: 28px 0; font-size: 1.3rem; }
   & dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 6vw; }
   & dl div { border-top: 4px solid; padding: 14px 0 30px; }

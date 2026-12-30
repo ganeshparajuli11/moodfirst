@@ -3,47 +3,43 @@
 @import "shadcn/tailwind.css";
 
 :root {
-  --paper: #e9efec;
-  --ink: #14231e;
-  --moss: #4b5f56;
-  --bergamot: #cfd64a;
-  --pepper: #ef6f86;
-  --vetiver: #33543f;
-  --iris: #a9b4ea;
-  --ember: #e8743b;
+  --white: #ffffff;
+  --sun: #ffd400;
+  --cap: #0c0a08;
+  --ash: #b9b2a8;
+  --slate: #c9dcda;
+  --coal: #2a0c07;
 
-  --background: var(--paper);
-  --foreground: var(--ink);
-  --card: var(--paper);
-  --card-foreground: var(--ink);
-  --popover: var(--paper);
-  --popover-foreground: var(--ink);
-  --primary: var(--ink);
-  --primary-foreground: var(--paper);
-  --secondary: var(--bergamot);
-  --secondary-foreground: var(--ink);
-  --muted: var(--paper);
-  --muted-foreground: var(--moss);
-  --accent: var(--bergamot);
-  --accent-foreground: var(--ink);
-  --destructive: var(--ember);
-  --border: var(--ink);
-  --input: var(--ink);
-  --ring: var(--ink);
+  --background: var(--white);
+  --foreground: var(--cap);
+  --card: var(--white);
+  --card-foreground: var(--cap);
+  --popover: var(--white);
+  --popover-foreground: var(--cap);
+  --primary: var(--cap);
+  --primary-foreground: var(--white);
+  --secondary: var(--sun);
+  --secondary-foreground: var(--cap);
+  --muted: var(--white);
+  --muted-foreground: var(--cap);
+  --accent: var(--sun);
+  --accent-foreground: var(--cap);
+  --destructive: var(--coal);
+  --border: var(--cap);
+  --input: var(--cap);
+  --ring: var(--cap);
   --radius: 2px;
 }
 
 @theme inline {
-  --font-sans: var(--font-familjen);
-  --font-heading: var(--font-familjen);
-  --color-paper: var(--paper);
-  --color-ink: var(--ink);
-  --color-moss: var(--moss);
-  --color-bergamot: var(--bergamot);
-  --color-pepper: var(--pepper);
-  --color-vetiver: var(--vetiver);
-  --color-iris: var(--iris);
-  --color-ember: var(--ember);
+  --font-sans: var(--font-figtree);
+  --font-heading: var(--font-tenor);
+  --color-white: var(--white);
+  --color-sun: var(--sun);
+  --color-cap: var(--cap);
+  --color-ash: var(--ash);
+  --color-slate: var(--slate);
+  --color-coal: var(--coal);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -71,22 +67,26 @@
   * { @apply border-border outline-ring/50; }
   html { @apply font-sans; }
   body { @apply bg-background text-foreground text-lg; }
-  h1, h2, h3 { font-weight: 500; letter-spacing: -0.035em; text-wrap: balance; }
+  h1, h2, h3 { font-family: var(--font-tenor); font-weight: 400; letter-spacing: -0.02em; text-wrap: balance; }
   a, button { transition: opacity 160ms ease-out, background-color 160ms ease-out; }
-  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
-  .draw { animation: draw 1.6s cubic-bezier(0.3, 0, 0.1, 1) both; }
+  .rise { animation: rise 1.4s cubic-bezier(0.16, 1, 0.3, 1) both; }
 }
-@keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes rise { from { opacity: 0; transform: translateY(6vh) scale(0.96); } }
 
-/* The day: stacked panels by default, one long strip when it can slide. */
-.strip-chart { display: none; }
-@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
-  .day { overflow-x: auto; }
-  .strip { position: relative; display: flex; width: 300vw; height: 100svh; }
-  .strip > article { width: 100vw; background: none; color: var(--ink); }
-  .strip-chart { display: block; position: absolute; inset: auto 0 0; width: 100%; height: 52%; }
+/* Hours: three full screens in a row until the film stacks them. */
+.hours[data-film] { height: 100svh; overflow: hidden; }
+.hours[data-film] > article { position: absolute; inset: 0; }
+
+/* Label printed on the glass, sized from the bottle's own width. */
+.bottle { container-type: inline-size; }
+.bottle-label { font: 400 5.2cqw/1.25 var(--font-tenor); }
+
+.lift { transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  article:hover > .lift { transform: translateY(-2.5%); }
 }

@@ -48,7 +48,7 @@ Ask in this order, one or two at a time, always with a recommendation:
 | `motion` | **Still**: hover and focus only. **Gentle**: short entrances. **Scroll story**: a few pinned scenes moved by scrolling (GSAP). **Product film**: one object carries the page as you scroll, the approach Apple's product pages made familiar (GSAP, needs strong images or 3D) |
 | `theme` | Light, dark, or both |
 
-Say what motion costs: "Product film" needs image frames or a 3D model and the most work on phones. If they have no assets for it, say so and recommend "Scroll story".
+Say what motion costs: "Product film" needs image frames or a 3D model and the most work on phones. One sharp product photo on a plain background is enough for a short film: cut it out, then scale it until its colour fills the screen (see `motion.md`). With no usable photo, recommend "Scroll story".
 
 Save each one, for example `MF pick motion "Scroll story: one pinned scene" --by person --why "wants an Apple feel, has no 3D"`.
 

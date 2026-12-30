@@ -48,6 +48,16 @@ export function Scene() {
 - Create triggers in page order, and call `ScrollTrigger.refresh()` after late images or fonts change the height.
 - Keep pinned scenes to one or two, each no longer than about two extra screens of scrolling. People came to do something.
 
+## A product film from one photo
+
+`examples/perfume/src/components/film.tsx` shows it: the camera goes through a perfume bottle.
+
+1. Start from a photo at least 3000px tall, on a plain background. Cut it out and save it as WebP with transparency.
+2. Pin the first screen. Scale the product with `ease: "power2.in"` around a point inside its cleanest area, until that area covers the screen. Work the scale out from the element's size inside a function, and set `invalidateOnRefresh: true`, so it fits every screen.
+3. Near the end, fade in a flat layer of the same colour. The next section starts in that colour, so there is no visible cut.
+4. Follow it with full-screen photos that wipe over each other using `clip-path`, one idea per photo.
+5. Use `scrub: 0.6` for a little weight. It feels smooth without taking over the page's scrolling.
+
 ## Check it
 
 Scroll down, back up, and reload in the middle. Resize across 768px. Turn on reduced motion. Hover everything and see whether neighbours move. On a phone, use normal scrolling instead of a pinned scene unless it has been tried on a real one.

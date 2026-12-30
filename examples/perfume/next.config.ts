@@ -5,7 +5,7 @@ import type { NextConfig } from "next";
 const base = process.env.PAGES_BASE;
 
 const nextConfig: NextConfig = {
-  ...(base ? { output: "export" as const, basePath: base } : {}),
+  ...(base ? { output: "export" as const, basePath: base, images: { unoptimized: true } } : {}),
   cacheComponents: !base,
   partialPrefetching: !base,
   turbopack: {
