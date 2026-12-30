@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slow Hours: pick a direction</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#161616);--fg:light-dark(#1b1b1b,#eee);--dim:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#d2d2ce,#383838)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding:clamp(16px,4vw,48px)}
+h1{font-size:1.5rem;font-weight:600;margin:0 0 .25rem}p{margin:0;color:var(--dim);max-width:65ch}section{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+h2{font-size:1.125rem;margin:0}.f{position:relative;margin:16px 0;overflow:hidden;border:1px solid var(--line);background:#fff}
+iframe{border:0;width:1280px;height:800px;transform-origin:0 0;display:block}dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 20px;margin:0 0 16px}dt{color:var(--dim)}dd{margin:0}
+button,a.b{font:inherit;color:var(--bg);background:var(--fg);border:0;padding:10px 16px;border-radius:6px;cursor:pointer;display:inline-block;text-decoration:none}a.b{background:none;color:var(--fg);text-decoration:underline}
+</style>
+<h1>Slow Hours: pick a direction</h1><p>Each one is a live page, so scroll and hover inside it. You can mix them, for example "layout from A, colours from C". Copy a choice and paste it back to your AI tool.</p>
+<section><h2>A. Green glass</h2><p>The classic perfume look, in vetiver green instead of brown and gold.</p><div class="f"><iframe src="directions/a.html" title="Preview of Green glass"></iframe></div>
+<dl><dt>Layout</dt><dd>Words left, bottle right</dd><dt>Colour</dt><dd>Deep green, pale leaf</dd><dt>Type</dt><dd>Bodoni Moda with Figtree</dd><dt>Motion</dt><dd>Bottle lifts slightly on hover</dd><dt>Learned from</dt><dd>Dribbble perfume results</dd><dt>Watch out for</dt><dd>Needs real bottle photos before launch, and is closest to what others do</dd></dl>
+<button data-t="I choose A, Green glass.">Copy "I choose A"</button> <a class="b" href="directions/a.html" target="_blank">Open full size</a></section>
+<section><h2>B. Eight hours</h2><p>The perfume is a chart: see what you will smell at every hour.</p><div class="f"><iframe src="directions/b.html" title="Preview of Eight hours"></iframe></div>
+<dl><dt>Layout</dt><dd>Big sentence, then a full-width hour chart</dd><dt>Colour</dt><dd>Bergamot, pink pepper and vetiver on cool pale green</dd><dt>Type</dt><dd>Familjen Grotesk throughout</dd><dt>Motion</dt><dd>The day draws itself as you scroll</dd><dt>Learned from</dt><dd>Scented Connections, Annatwelve and tide tables</dd><dt>Watch out for</dt><dd>The hours must be true, so the maker has to test each scent</dd></dl>
+<button data-t="I choose B, Eight hours.">Copy "I choose B"</button> <a class="b" href="directions/b.html" target="_blank">Open full size</a></section>
+<section><h2>C. Seed packets</h2><p>Each scent is a packet with a bold drawing and plain facts.</p><div class="f"><iframe src="directions/c.html" title="Preview of Seed packets"></iframe></div>
+<dl><dt>Layout</dt><dd>Three packets side by side</dd><dt>Colour</dt><dd>Yellow, sky and coral with one navy ink</dd><dt>Type</dt><dd>Caprasimo with Figtree</dd><dt>Motion</dt><dd>Packets tilt when touched</dd><dt>Learned from</dt><dd>Vintage seed packets</dd><dt>Watch out for</dt><dd>May feel too playful for a £90 bottle</dd></dl>
+<button data-t="I choose C, Seed packets.">Copy "I choose C"</button> <a class="b" href="directions/c.html" target="_blank">Open full size</a></section>
+<script>
+const fit=()=>document.querySelectorAll('.f').forEach(f=>{const i=f.firstElementChild,phone=f.clientWidth<600,w=phone?390:1280,h=phone?700:800,s=f.clientWidth/w;i.style.width=w+'px';i.style.height=h+'px';i.style.transform='scale('+s+')';f.style.height=h*s+'px'});
+addEventListener('resize',fit);fit();
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.t);b.textContent='Copied. Paste it to your AI tool.'}catch{b.textContent=b.dataset.t}}));
+</script></html>

@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+:root {
+  --paper: #e9efec;
+  --ink: #14231e;
+  --moss: #4b5f56;
+  --bergamot: #cfd64a;
+  --pepper: #ef6f86;
+  --vetiver: #33543f;
+  --iris: #a9b4ea;
+  --ember: #e8743b;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
+  --secondary: var(--bergamot);
+  --secondary-foreground: var(--ink);
+  --muted: var(--paper);
+  --muted-foreground: var(--moss);
+  --accent: var(--bergamot);
+  --accent-foreground: var(--ink);
+  --destructive: var(--ember);
+  --border: var(--ink);
+  --input: var(--ink);
+  --ring: var(--ink);
+  --radius: 2px;
+}
+
+@theme inline {
+  --font-sans: var(--font-familjen);
+  --font-heading: var(--font-familjen);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-moss: var(--moss);
+  --color-bergamot: var(--bergamot);
+  --color-pepper: var(--pepper);
+  --color-vetiver: var(--vetiver);
+  --color-iris: var(--iris);
+  --color-ember: var(--ember);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html { @apply font-sans; }
+  body { @apply bg-background text-foreground text-lg; }
+  h1, h2, h3 { font-weight: 500; letter-spacing: -0.035em; text-wrap: balance; }
+  a, button { transition: opacity 160ms ease-out, background-color 160ms ease-out; }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .draw { animation: draw 1.6s cubic-bezier(0.3, 0, 0.1, 1) both; }
+}
+@keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
+/* The day: stacked panels by default, one long strip when it can slide. */
+.strip-chart { display: none; }
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .day { overflow-x: auto; }
+  .strip { position: relative; display: flex; width: 300vw; height: 100svh; }
+  .strip > article { width: 100vw; background: none; color: var(--ink); }
+  .strip-chart { display: block; position: absolute; inset: auto 0 0; width: 100%; height: 52%; }
+}

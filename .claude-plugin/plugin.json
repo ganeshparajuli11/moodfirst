@@ -1,0 +1,9 @@
+{
+  "name": "moodfirst",
+  "version": "0.1.0",
+  "description": "Research real sites, let the person pick the look, set up the stack, and remember every design decision.",
+  "author": { "name": "Ganesh Parajuli" },
+  "repository": "https://github.com/ganeshparajuli11/moodfirst",
+  "license": "MIT",
+  "keywords": ["design", "website", "agent-skills", "nextjs", "gsap"]
+}

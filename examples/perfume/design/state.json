@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "name": "Slow Hours",
+  "idea": "Online shop for a small perfume maker (made-up brand for a test run)",
+  "phase": "build",
+  "done": [
+    "brief",
+    "research",
+    "choose",
+    "stack",
+    "build"
+  ],
+  "choices": {
+    "audience": {
+      "value": "People buying perfume online without smelling it first",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "goal": {
+      "value": "Order a sample set",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "assets": {
+      "value": "No photos, no logo",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "pages": {
+      "value": "Home",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "taste": {
+      "value": "Colour from ingredients; no dark bottle photo",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "direction": {
+      "value": "B, Eight hours",
+      "why": "answers what buyers cannot judge online",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "layout": {
+      "value": "Big sentence, full-width hour chart, then rows",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "colour": {
+      "value": "Bergamot, pink pepper and vetiver on cool pale green",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "type": {
+      "value": "Familjen Grotesk only",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "motion": {
+      "value": "Scroll story: the day moves sideways once",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "theme": {
+      "value": "Light",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "stack": {
+      "value": "Next.js",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "accounts": {
+      "value": "None",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    }
+  },
+  "history": [],
+  "next": "First version is built. Make the changes the person asks for.",
+  "created": "2026-12-30",
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "moodfirst",
+  "description": "Research real sites, let the person pick the look, set up the stack, and remember every design decision.",
+  "owner": { "name": "Ganesh Parajuli" },
+  "plugins": [{ "name": "moodfirst", "source": "./", "description": "Research real sites, let the person pick the look, set up the stack, and remember every design decision." }]
+}
