@@ -12,7 +12,7 @@ const NEEDS = {
   stack: ['stack', 'accounts'],
   build: [],
 }
-const FILES = { brief: [], research: ['design/references.md'], choose: ['DESIGN.md', 'design/tokens.json'], stack: ['package.json|web/package.json'], build: [] }
+const FILES = { brief: [], research: ['design/references.md'], choose: ['DESIGN.md', 'design/tokens.json'], stack: ['package.json|web/package.json|index.html|www/index.html|public/index.html'], build: [] }
 const START = '<!-- moodfirst:start -->'
 const END = '<!-- moodfirst:end -->'
 

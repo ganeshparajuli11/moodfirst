@@ -2,11 +2,13 @@
   "version": 1,
   "name": "Moodfirst website",
   "idea": "Explains the skill and lets people feel it: visitors restyle the page themselves",
-  "phase": "stack",
+  "phase": "build",
   "done": [
     "brief",
     "research",
-    "choose"
+    "choose",
+    "stack",
+    "build"
   ],
   "choices": {
     "audience": {
@@ -83,7 +85,7 @@
     }
   },
   "history": [],
-  "next": "Start the stack phase",
+  "next": "First version is built. Make the changes the person asks for.",
   "created": "2026-12-30",
   "updated": "2026-12-30"
 }

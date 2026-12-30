@@ -33,3 +33,9 @@ Newest at the bottom.
 - 2026-12-30: Chose stack: Plain HTML, CSS and one small script (one page needs no framework)
 
 - 2026-12-30: Chose accounts: None
+
+- 2026-12-30: Finished the stack phase
+
+- 2026-12-30: Built the page with three looks and published it. Checked at 360, 768, 1280 and 1920px. Next: Make the changes Ganesh asks for
+
+- 2026-12-30: Finished the build phase

@@ -100,3 +100,12 @@ test('check reports weak contrast', () => {
   assert.match(check(r).problems[0].what, /contrast 2\.85/)
   assert.equal(Math.round(contrast('#000000', '#ffffff')), 21)
 })
+test('a plain HTML site can finish the stack phase', () => {
+  const r = fresh()
+  const s = JSON.parse(get(r, 'design/state.json')); s.phase = 'stack'
+  put(r, 'design/state.json', JSON.stringify(s))
+  for (const k of ['stack', 'accounts']) main(['pick', k, 'x', '--by', 'person'], r)
+  assert.throws(() => main(['done', 'stack'], r), /missing/)
+  put(r, 'www/index.html', 'x')
+  assert.match(main(['done', 'stack'], r), /build/)
+})
