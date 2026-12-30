@@ -30,6 +30,8 @@ MF adopt app-tmp
 npx shadcn@latest init -y -d
 ```
 
+To publish as plain files (GitHub Pages, for example), set `output: "export"` in `next.config.ts` and turn `cacheComponents` and `partialPrefetching` off, because the build refuses them together.
+
 ### Express + React
 
 ```

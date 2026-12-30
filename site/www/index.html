@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-look="paint">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodfirst: pick the look before the code</title>
+<meta name="description" content="A free skill for AI coding tools. It researches real sites, shows you live designs to choose from, sets up your stack and remembers every decision.">
+<meta property="og:title" content="Moodfirst: pick the look before the code">
+<meta property="og:description" content="A free skill that makes your AI coding tool show you real design choices before it builds.">
+<meta property="og:image" content="https://ganeshparajuli11.github.io/moodfirst/share.png">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@600;800&family=Overpass:wght@400;600;900&family=Rethink+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{const l=location.hash.slice(1)||localStorage.look;if(['paint','manual','poster'].includes(l))document.documentElement.dataset.look=l}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <strong>Moodfirst</strong>
+  <nav aria-label="Main"><a href="choose/board.html">Try choosing</a><a href="https://github.com/ganeshparajuli11/moodfirst">GitHub</a></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="say">
+      <h1><span>Pick the look</span> <span>before the code</span></h1>
+      <p>Moodfirst is a free skill for Claude Code, Codex, Cursor and other AI coding tools. Your AI studies real websites, then shows you designs to choose from. It builds the one you pick.</p>
+      <div class="cmd"><code>npx skills add ganeshparajuli11/moodfirst</code><button type="button" id="copy">Copy</button></div>
+      <p class="try">This page works the same way. Change its look with the buttons at the bottom of your screen.</p>
+    </div>
+    <div class="strips" aria-hidden="true"><i>Tomato</i><i>Butter</i><i>Mint</i><i>Navy</i></div>
+    <svg class="drawing" viewBox="0 0 420 340" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M20 40h110v90H20zM20 62h110M155 40h110v90H155zM290 40h110v90H290z"/><circle cx="210" cy="85" r="24"/><path d="M308 112l24-34 20 22 14-14 16 26"/><path d="M38 84h50M38 104h74"/>
+        <path class="hot" d="M210 150v48M194 182l16 18 16-18"/><path d="M90 220h240v100H90zM90 244h240"/><circle class="hot" cx="210" cy="282" r="22"/>
+      </g>
+    </svg>
+  </section>
+
+  <section class="how" aria-labelledby="how">
+    <h2 id="how">You ask for a perfume website. Then this happens.</h2>
+    <ol class="steps">
+      <li><h3>Brief</h3><p>It asks who the site is for and what you already have, such as photos or a logo.</p></li>
+      <li><h3>Research</h3><p>It opens Awwwards, Dribbble and live competitors, and notes what they all do the same.</p></li>
+      <li><h3>Choose</h3><p>You get three different live designs. Pick one or mix them, then choose the animation and theme.</p></li>
+      <li><h3>Stack</h3><p>Next.js, or Express with React. Current versions, with Tailwind and shadcn. GSAP and user accounts only if you want them.</p></li>
+      <li><h3>Build</h3><p>One section at a time, checked against the design you picked.</p></li>
+    </ol>
+  </section>
+
+  <section class="proof" aria-labelledby="proof">
+    <div><h2 id="proof">One perfume brand, three answers</h2>
+    <p>We tested it on a made-up brand called Slow Hours. The first design does what most perfume sites do. The second turns scent into an hour-by-hour chart. The third borrows from seed packets.</p>
+    <p class="links"><a href="choose/board.html">Open the choice board</a> <a href="perfume/">See the finished site</a></p></div>
+    <div class="shots">
+      <img src="a.png" width="1280" height="800" alt="Design A: a green glass bottle beside a thin serif headline" loading="lazy">
+      <img src="b.png" width="1280" height="800" alt="Design B: a large headline above overlapping green, pink and yellow scent curves" loading="lazy">
+      <img src="c.png" width="1280" height="800" alt="Design C: three bright packets with a sun, a flower and a flame" loading="lazy">
+    </div>
+  </section>
+
+  <section class="memory" aria-labelledby="memory">
+    <h2 id="memory">Tomorrow, it still knows your design</h2>
+    <p>AI tools start each session fresh, so page three ends up a different blue. Moodfirst saves your choices in the project, and the next session reads them first.</p>
+    <dl>
+      <div><dt>design/state.json</dt><dd>Every choice, and the next step</dd></div>
+      <div><dt>design/log.md</dt><dd>What was done last</dd></div>
+      <div><dt>DESIGN.md</dt><dd>Colours, type, layout, motion and voice</dd></div>
+      <div><dt>moodfirst.mjs check</dt><dd>Lists colours and fonts in your code that aren't in the design</dd></div>
+    </dl>
+  </section>
+
+  <section class="limits" aria-labelledby="limits">
+    <h2 id="limits">What it can't do</h2>
+    <ul>
+      <li>Open every site. Some block AI tools or ask for a login, so it moves on and asks you for screenshots.</li>
+      <li>Judge beauty. The checker reads code, so the final look is your call.</li>
+      <li>Force an AI to listen. Saved rules make drift easier to spot, not impossible.</li>
+    </ul>
+  </section>
+</main>
+<footer><span>Free and open source, MIT licence</span><a href="https://github.com/ganeshparajuli11/moodfirst/blob/main/docs/why.md">Why it works this way</a><a href="https://github.com/ganeshparajuli11">Made by Ganesh Parajuli</a></footer>
+<div class="looks" role="group" aria-label="Change how this page looks">
+  <button type="button" data-set="paint">Paint card</button><button type="button" data-set="manual">Manual</button><button type="button" data-set="poster">Poster</button>
+</div>
+<script src="site.js"></script>
+</body>
+</html>

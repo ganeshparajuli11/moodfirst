@@ -2,6 +2,8 @@
 
 Pick the look before the code. Moodfirst is a skill for Claude Code, Codex, Cursor and other AI coding tools. It makes the AI research real websites, show you live previews to choose from, set up the stack you want, and remember every decision.
 
+**[See the website](https://ganeshparajuli11.github.io/moodfirst/)**, or [try choosing a design](https://ganeshparajuli11.github.io/moodfirst/choose/board.html) and [open the finished example](https://ganeshparajuli11.github.io/moodfirst/perfume/).
+
 ![Three live previews for one perfume shop: a green glass bottle, an hour-by-hour scent chart, and seed packets](docs/images/board.png)
 
 ## How it goes

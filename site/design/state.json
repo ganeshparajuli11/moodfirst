@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "name": "Moodfirst website",
+  "idea": "Explains the skill and lets people feel it: visitors restyle the page themselves",
+  "phase": "stack",
+  "done": [
+    "brief",
+    "research",
+    "choose"
+  ],
+  "choices": {
+    "audience": {
+      "value": "Coders who build sites with AI tools and are tired of the same look",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "goal": {
+      "value": "Copy the install command",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "pages": {
+      "value": "One page, plus the live board and the perfume example",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "assets": {
+      "value": "Screens from the perfume test",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "direction": {
+      "value": "All three: the visitor switches the page between Paint card, Manual and Poster",
+      "why": "the page does what the skill does",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "layout": {
+      "value": "Same words, three different structures",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "colour": {
+      "value": "Paint card: four flat paints. Manual: white, black, one blue. Poster: one blue, one pale ink",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "type": {
+      "value": "Rethink Sans, Overpass, Big Shoulders",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "motion": {
+      "value": "Gentle: a cross-fade when the look changes",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "theme": {
+      "value": "Set by each look",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "stack": {
+      "value": "Plain HTML, CSS and one small script",
+      "why": "one page needs no framework",
+      "by": "agent",
+      "at": "2026-12-30"
+    },
+    "accounts": {
+      "value": "None",
+      "why": "",
+      "by": "agent",
+      "at": "2026-12-30"
+    }
+  },
+  "history": [],
+  "next": "Start the stack phase",
+  "created": "2026-12-30",
+  "updated": "2026-12-30"
+}
